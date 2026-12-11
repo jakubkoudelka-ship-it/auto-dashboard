@@ -4,7 +4,7 @@
     "query": "škoda octavia combi 1.6 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=%C5%A1koda%20octavia%20combi%201.6%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:56:46.633548+00:00",
+    "scraped_at": "2026-12-11T22:50:38.327139+00:00",
     "listings": [
       {
         "title": "Škoda octavia 3 Nová STK",
@@ -86,6 +86,15 @@
         "location": "Uherské Hradiště686 01",
         "thumbnail": null,
         "engine_match": true
+      },
+      {
+        "title": "ŠKODA OCTAVIA I COMBI 1.6 SR – ROZPRODEJ DÍLŮ",
+        "url": "https://auto.bazos.cz/inzerat/227373559/skoda-octavia-combi-16-sr-nd.php",
+        "price_text": "Nabídněte",
+        "price": null,
+        "location": "Ústí nad Labem403 40",
+        "thumbnail": null,
+        "engine_match": true
       }
     ]
   },
@@ -94,11 +103,11 @@
     "query": "fiat tipo kombi 1.4 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=fiat%20tipo%20kombi%201.4%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:56:49.448857+00:00",
+    "scraped_at": "2026-12-11T22:50:41.235559+00:00",
     "listings": [
       {
         "title": "Fiat Tipo 2018 1.4 Turbo S-Design 88 kW",
-        "url": "https://auto.bazos.cz/inzerat/227455090/fiat-tipo-2018-14-turbo-s-design-88-kw.php",
+        "url": "https://auto.bazos.cz/inzerat/227607146/fiat-tipo-2018-14-turbo-s-design-88-kw.php",
         "price_text": "179 999 Kč",
         "price": 179999,
         "location": "Chrudim537 01",
@@ -116,7 +125,7 @@
       },
       {
         "title": "Fiat Tipo 2017 1.4 Pop 70 kW",
-        "url": "https://auto.bazos.cz/inzerat/227455037/fiat-tipo-2017-14-pop-70-kw.php",
+        "url": "https://auto.bazos.cz/inzerat/227607076/fiat-tipo-2017-14-pop-70-kw.php",
         "price_text": "174 999 Kč",
         "price": 174999,
         "location": "Chrudim537 01",
@@ -130,7 +139,7 @@
     "query": "toyota avensis kombi benzín",
     "search_url": "https://auto.bazos.cz/?hledat=toyota%20avensis%20kombi%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:56:52.223103+00:00",
+    "scraped_at": "2026-12-11T22:50:43.939497+00:00",
     "listings": [
       {
         "title": "Toyota Avensis 1.8 benzín/LPG, 2012, 6st. manuál",
@@ -175,7 +184,7 @@
     "query": "ford mondeo combi 2.0 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=ford%20mondeo%20combi%202.0%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:56:55.078614+00:00",
+    "scraped_at": "2026-12-11T22:50:46.814227+00:00",
     "listings": [
       {
         "title": "Prodám Ford Mondeo Combi 2.0i (2008) – Sleva při rychlém jed",
@@ -220,7 +229,7 @@
     "query": "ford focus combi 1.6 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=ford%20focus%20combi%201.6%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:56:57.794140+00:00",
+    "scraped_at": "2026-12-11T22:50:49.682622+00:00",
     "listings": [
       {
         "title": "Ford Focus Combi 1.6i 74kW VÝHŘEV SKLA Mlhovky EL ZRCÁTKA",
@@ -274,8 +283,17 @@
     "query": "kia ceed sw benzín",
     "search_url": "https://auto.bazos.cz/?hledat=kia%20ceed%20sw%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:00.448998+00:00",
+    "scraped_at": "2026-12-11T22:50:52.397563+00:00",
     "listings": [
+      {
+        "title": "Prodam Kia Ceed",
+        "url": "https://auto.bazos.cz/inzerat/227631095/prodam.php",
+        "price_text": "50 000 Kč",
+        "price": 50000,
+        "location": "Praha 5156 00",
+        "thumbnail": null,
+        "engine_match": null
+      },
       {
         "title": "Kia Ceed 1.4 BENZIN 120 000KM NOVA STK ČESKY PŮVOD",
         "url": "https://auto.bazos.cz/inzerat/227594771/kia-ceed-14-benzin-120-000km-nova-stk-cesky-puvod.php",
@@ -304,15 +322,6 @@
         "engine_match": null
       },
       {
-        "title": "Kia ceed kombi 1,6 gdi 99kw",
-        "url": "https://auto.bazos.cz/inzerat/227388810/kia-ceed-kombi-16-gdi-99kw.php",
-        "price_text": "100 000 Kč",
-        "price": 100000,
-        "location": "Pelhřimov396 01",
-        "thumbnail": null,
-        "engine_match": null
-      },
-      {
         "title": "Kia Ceed 1.6 SW GDI 99kw",
         "url": "https://auto.bazos.cz/inzerat/227315364/kia-ceed-16-sw-gdi-99kw.php",
         "price_text": "191 555 Kč",
@@ -327,6 +336,15 @@
         "price_text": "99 900 Kč",
         "price": 99900,
         "location": "Ústí nad Labem400 04",
+        "thumbnail": null,
+        "engine_match": null
+      },
+      {
+        "title": "Kia ceed kombi 1,6 gdi 99kw",
+        "url": "https://auto.bazos.cz/inzerat/227388810/kia-ceed-kombi-16-gdi-99kw.php",
+        "price_text": "100 000 Kč",
+        "price": 100000,
+        "location": "Havlíčkův Brod582 91",
         "thumbnail": null,
         "engine_match": null
       },
@@ -355,20 +373,20 @@
     "query": "mazda 6 kombi 2.0 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=mazda%206%20kombi%202.0%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:03.170735+00:00",
+    "scraped_at": "2026-12-11T22:50:55.213964+00:00",
     "listings": [
       {
         "title": "Mazda 6 2.0i AUTOMAT 114 kW VÝHŘEV SENZORY",
         "url": "https://auto.bazos.cz/inzerat/226938070/mazda-6-20i-automat-114-kw-vyhrev-senzory.php",
-        "price_text": "159 000 Kč",
-        "price": 159000,
+        "price_text": "154 000 Kč",
+        "price": 154000,
         "location": "Brno625 00",
         "thumbnail": null,
         "engine_match": true
       },
       {
         "title": "MAZDA 6 2.0 114 KW TE PLUS AUTOMAT 217TKM - BENZÍN",
-        "url": "https://auto.bazos.cz/inzerat/227530964/mazda-6-20-114-kw-te-plus-automat-217tkm-benzin.php",
+        "url": "https://auto.bazos.cz/inzerat/227609628/mazda-6-20-114-kw-te-plus-automat-217tkm-benzin.php",
         "price_text": "129 900 Kč",
         "price": 129900,
         "location": "Brno602 00",
@@ -450,15 +468,15 @@
       {
         "title": "Mazda 6 2.0i AUTOMAT BENZÍN 114 kW VÝHŘEV SENZORY",
         "url": "https://auto.bazos.cz/inzerat/226700002/mazda-6-20i-automat-benzin-114-kw-vyhrev-senzory.php",
-        "price_text": "159 000 Kč",
-        "price": 159000,
+        "price_text": "154 000 Kč",
+        "price": 154000,
         "location": "Brno625 00",
         "thumbnail": null,
         "engine_match": true
       },
       {
         "title": "MAZDA 6 2.0 108 KW EXCLUSIVE 178TKM - BENZÍN",
-        "url": "https://auto.bazos.cz/inzerat/227530903/mazda-6-20-108-kw-exclusive-178tkm-benzin.php",
+        "url": "https://auto.bazos.cz/inzerat/227609513/mazda-6-20-108-kw-exclusive-178tkm-benzin.php",
         "price_text": "129 900 Kč",
         "price": 129900,
         "location": "Brno602 00",
@@ -468,15 +486,15 @@
       {
         "title": "Mazda 6 2.0i 114 kW BENZÍN AUTOMAT VÝHŘEV TEMPOMAT",
         "url": "https://auto.bazos.cz/inzerat/225652688/mazda-6-20i-114-kw-benzin-automat-vyhrev-tempomat.php",
-        "price_text": "159 000 Kč",
-        "price": 159000,
+        "price_text": "154 000 Kč",
+        "price": 154000,
         "location": "Brno625 00",
         "thumbnail": null,
         "engine_match": true
       },
       {
         "title": "MAZDA 6 2.0 114 KW ACTIVE 226TKM - BENZÍN",
-        "url": "https://auto.bazos.cz/inzerat/227530875/mazda-6-20-114-kw-active-226tkm-benzin.php",
+        "url": "https://auto.bazos.cz/inzerat/227609470/mazda-6-20-114-kw-active-226tkm-benzin.php",
         "price_text": "129 900 Kč",
         "price": 129900,
         "location": "Brno602 00",
@@ -485,7 +503,7 @@
       },
       {
         "title": "MAZDA 6 2.0 114 KW TE PLUS AUTOMAT FACELIFT - BENZÍN",
-        "url": "https://auto.bazos.cz/inzerat/227530815/mazda-6-20-114-kw-te-plus-automat-facelift-benzin.php",
+        "url": "https://auto.bazos.cz/inzerat/227609372/mazda-6-20-114-kw-te-plus-automat-facelift-benzin.php",
         "price_text": "149 900 Kč",
         "price": 149900,
         "location": "Brno602 00",
@@ -499,8 +517,17 @@
     "query": "peugeot 308 sw 1.6 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=peugeot%20308%20sw%201.6%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:05.873946+00:00",
+    "scraped_at": "2026-12-11T22:50:57.847864+00:00",
     "listings": [
+      {
+        "title": "Peugeot 308 1.6 THP (92kw)02/2014",
+        "url": "https://auto.bazos.cz/inzerat/225801950/peugeot-308.php",
+        "price_text": "140 000 Kč",
+        "price": 140000,
+        "location": "Kladno272 01",
+        "thumbnail": null,
+        "engine_match": true
+      },
       {
         "title": "Peugeot 308 SW,1.6VTi/ r.v. 2013 , benzín,najeto 120000 km.",
         "url": "https://auto.bazos.cz/inzerat/227504090/peugeot-308-sw-rv-2013-najeto-120000-km.php",
@@ -516,6 +543,15 @@
         "price_text": "89 000 Kč",
         "price": 89000,
         "location": "Břeclav692 01",
+        "thumbnail": null,
+        "engine_match": true
+      },
+      {
+        "title": "Peugeot 308 SW 1.6i 16V MODEL 2011 7-MÍST MOŽNO NA SPLÁTKY",
+        "url": "https://auto.bazos.cz/inzerat/227629451/peugeot-308-sw-16i-16v-model-2011-7-mist-mozno-na-splatky.php",
+        "price_text": "79 999 Kč",
+        "price": 79999,
+        "location": "Teplice415 01",
         "thumbnail": null,
         "engine_match": true
       },
@@ -556,15 +592,6 @@
         "engine_match": null
       },
       {
-        "title": "Peugeot 308 SW 1.6i 16V MODEL 2011 7-MÍST MOŽNO NA SPLÁTKY",
-        "url": "https://auto.bazos.cz/inzerat/226478938/peugeot-308-sw-16i-16v-model-2011-7-mist-mozno-na-splatky.php",
-        "price_text": "79 999 Kč",
-        "price": 79999,
-        "location": "Teplice415 01",
-        "thumbnail": null,
-        "engine_match": true
-      },
-      {
         "title": "Peugeot 308SW, benzín, 2010",
         "url": "https://auto.bazos.cz/inzerat/225986749/peugeot-308sw-benzin-2010.php",
         "price_text": "70 000 Kč",
@@ -572,15 +599,6 @@
         "location": "Praha - východ251 01",
         "thumbnail": null,
         "engine_match": null
-      },
-      {
-        "title": "Peugeot 308 1.6 THP (92kw)02/2014",
-        "url": "https://auto.bazos.cz/inzerat/225801950/peugeot-308.php",
-        "price_text": "140 000 Kč",
-        "price": 140000,
-        "location": "Kladno272 01",
-        "thumbnail": null,
-        "engine_match": true
       },
       {
         "title": "Peugeot 308 SW 1.6 benzín, 88kW",
@@ -625,7 +643,7 @@
     "query": "seat leon st 1.6 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=seat%20leon%20st%201.6%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:08.623469+00:00",
+    "scraped_at": "2026-12-11T22:51:00.704331+00:00",
     "listings": [
       {
         "title": "Seat leon 1.6 mpi",
@@ -652,7 +670,7 @@
     "query": "volvo v70 2.4 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=volvo%20v70%202.4%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:11.394707+00:00",
+    "scraped_at": "2026-12-11T22:51:03.501268+00:00",
     "listings": [
       {
         "title": "Volvo V70 Cross Country",
@@ -670,7 +688,7 @@
     "query": "škoda roomster 1.2 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=%C5%A1koda%20roomster%201.2%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:14.211684+00:00",
+    "scraped_at": "2026-12-11T22:51:06.413048+00:00",
     "listings": [
       {
         "title": "Škoda Roomster, nový model,klima",
@@ -684,8 +702,8 @@
       {
         "title": "ŠKODA ROOMSTER, NAVI, VÝHŘEVY, STK 10/28",
         "url": "https://auto.bazos.cz/inzerat/227365621/skoda-roomster-navi-vyhrevy-stk-1028.php",
-        "price_text": "58 900 Kč",
-        "price": 58900,
+        "price_text": "54 000 Kč",
+        "price": 54000,
         "location": "Trutnov541 01",
         "thumbnail": null,
         "engine_match": null
@@ -718,11 +736,38 @@
         "engine_match": true
       },
       {
+        "title": "Top stav,86 tis.km,Škoda Roomster 1.2 TSI 63 kW,2010,dva Kl.",
+        "url": "https://auto.bazos.cz/inzerat/227629636/top-stav86-tiskmskoda-roomster-12-tsi-63-kw2010dva-kl.php",
+        "price_text": "104 790 Kč",
+        "price": 104790,
+        "location": "Brno612 00",
+        "thumbnail": null,
+        "engine_match": true
+      },
+      {
         "title": "Škoda Roomster/1.2.TSI /63Kw/2012/118Tis,Km/1Maj.",
         "url": "https://auto.bazos.cz/inzerat/227267507/skoda-roomster-1251kw2011nove-rozvodynajeto-109tiskm.php",
         "price_text": "128 900 Kč",
         "price": 128900,
         "location": "České Budějovice370 11",
+        "thumbnail": null,
+        "engine_match": true
+      },
+      {
+        "title": "Škoda Roomster 1.2 i 12V 51 kW Style",
+        "url": "https://auto.bazos.cz/inzerat/227617734/skoda-roomster-12-i-12v-51-kw-style.php",
+        "price_text": "83 990 Kč",
+        "price": 83990,
+        "location": "Teplice417 03",
+        "thumbnail": null,
+        "engine_match": true
+      },
+      {
+        "title": "Škoda Roomster 1.2TSi 63kW - klimatizace - výhřev sedadel",
+        "url": "https://auto.bazos.cz/inzerat/227612311/skoda-roomster-12tsi-63kw-klimatizace-vyhrev-sedadel.php",
+        "price_text": "59 999 Kč",
+        "price": 59999,
+        "location": "Plzeň301 00",
         "thumbnail": null,
         "engine_match": true
       },
@@ -745,15 +790,6 @@
         "engine_match": true
       },
       {
-        "title": "Škoda Roomster 1.2TSi 63kW - klimatizace - výhřev sedadel",
-        "url": "https://auto.bazos.cz/inzerat/227570236/skoda-roomster-12tsi-63kw-klimatizace-vyhrev-sedadel.php",
-        "price_text": "59 999 Kč",
-        "price": 59999,
-        "location": "Plzeň301 00",
-        "thumbnail": null,
-        "engine_match": true
-      },
-      {
         "title": "Škoda Roomster 1.2 TSi  63kw - STK 2028 - Klimatizace",
         "url": "https://auto.bazos.cz/inzerat/227569545/skoda-roomster-12-tsi-63kw-stk-2028-klimatizace.php",
         "price_text": "84 900 Kč",
@@ -768,15 +804,6 @@
         "price_text": "128 900 Kč",
         "price": 128900,
         "location": "Olomouc783 91",
-        "thumbnail": null,
-        "engine_match": true
-      },
-      {
-        "title": "Škoda Roomster 1.2 TSi 63 kW Comfortline",
-        "url": "https://auto.bazos.cz/inzerat/227532876/skoda-roomster-12-tsi-63-kw-comfortline.php",
-        "price_text": "107 990 Kč",
-        "price": 107990,
-        "location": "Teplice417 03",
         "thumbnail": null,
         "engine_match": true
       },
@@ -797,15 +824,6 @@
         "location": "Bruntál795 01",
         "thumbnail": null,
         "engine_match": true
-      },
-      {
-        "title": "Top stav,86 tis.km,Škoda Roomster 1.2 TSI 63 kW,2010,dva Kl.",
-        "url": "https://auto.bazos.cz/inzerat/227479501/top-stav86-tiskmskoda-roomster-12-tsi-63-kw2010dva-kl.php",
-        "price_text": "106 790 Kč",
-        "price": 106790,
-        "location": "Brno612 00",
-        "thumbnail": null,
-        "engine_match": true
       }
     ]
   },
@@ -814,7 +832,7 @@
     "query": "dacia logan mcv 1.6 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=dacia%20logan%20mcv%201.6%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:16.898770+00:00",
+    "scraped_at": "2026-12-11T22:51:09.190045+00:00",
     "listings": []
   },
   {
@@ -822,7 +840,7 @@
     "query": "renault megane grandtour 1.6 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=renault%20megane%20grandtour%201.6%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:19.536692+00:00",
+    "scraped_at": "2026-12-11T22:51:11.821317+00:00",
     "listings": [
       {
         "title": "Renault Mégane 1,6 SCe 84kW Life Grandtour CZ (2018)",
@@ -840,8 +858,17 @@
     "query": "vw golf variant benzín",
     "search_url": "https://auto.bazos.cz/?hledat=vw%20golf%20variant%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:22.267147+00:00",
+    "scraped_at": "2026-12-11T22:51:14.648038+00:00",
     "listings": [
+      {
+        "title": "Volkswagen Golf Variant 1.4TSi 90kw",
+        "url": "https://auto.bazos.cz/inzerat/227622254/volkswagen-golf-variant-14tsi-90kw.php",
+        "price_text": "169 900 Kč",
+        "price": 169900,
+        "location": "Plzeň326 00",
+        "thumbnail": null,
+        "engine_match": null
+      },
       {
         "title": "Volkswagen Golf 7 VII variant 1.4 Tsi 90KW r.2014 159tis km",
         "url": "https://auto.bazos.cz/inzerat/226647110/volkswagen-golf-7-vii-variant-14-tsi-90kw-r2014-159tis-km.php",
@@ -967,15 +994,6 @@
         "location": "Chrudim538 43",
         "thumbnail": null,
         "engine_match": null
-      },
-      {
-        "title": "VOLKSWAGEN GOLF VARIANT1.4 TSI,PARK. SENZORY",
-        "url": "https://auto.bazos.cz/inzerat/226595504/volkswagen-golf-variant14-tsipark-senzory.php",
-        "price_text": "84 999 Kč",
-        "price": 84999,
-        "location": "Hradec Králové500 02",
-        "thumbnail": null,
-        "engine_match": null
       }
     ]
   },
@@ -984,7 +1002,7 @@
     "query": "citroen c5 tourer benzín",
     "search_url": "https://auto.bazos.cz/?hledat=citroen%20c5%20tourer%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:24.902819+00:00",
+    "scraped_at": "2026-12-11T22:51:17.296938+00:00",
     "listings": []
   },
   {
@@ -992,7 +1010,7 @@
     "query": "mazda premacy benzín",
     "search_url": "https://auto.bazos.cz/?hledat=mazda%20premacy%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:27.711136+00:00",
+    "scraped_at": "2026-12-11T22:51:20.013772+00:00",
     "listings": [
       {
         "title": "Mazda Premacy 1.8 i, 74 kW. - pojizdná",
@@ -1028,7 +1046,7 @@
     "query": "seat altea xl benzín",
     "search_url": "https://auto.bazos.cz/?hledat=seat%20altea%20xl%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:30.457256+00:00",
+    "scraped_at": "2026-12-11T22:51:22.803831+00:00",
     "listings": [
       {
         "title": "Seat Altea, XL1.4i,92KW,SERVIS.KN,126000KM",
@@ -1036,6 +1054,15 @@
         "price_text": "116 000 Kč",
         "price": 116000,
         "location": "Kolín280 02",
+        "thumbnail": null,
+        "engine_match": null
+      },
+      {
+        "title": "Seat Altea XL 1,2 TSI nyní po servisu pěkná výbava",
+        "url": "https://auto.bazos.cz/inzerat/227601184/seat-altea-xl-12-tsi-77kw-pekna-vybava.php",
+        "price_text": "133 000 Kč",
+        "price": 133000,
+        "location": "Český Krumlov382 32",
         "thumbnail": null,
         "engine_match": null
       },
@@ -1105,8 +1132,8 @@
       {
         "title": "Seat Altea XL",
         "url": "https://auto.bazos.cz/inzerat/226456416/seat-altea-xl.php",
-        "price_text": "57 000 Kč",
-        "price": 57000,
+        "price_text": "52 000 Kč",
+        "price": 52000,
         "location": "Ústí nad Labem400 07",
         "thumbnail": null,
         "engine_match": null
@@ -1155,15 +1182,6 @@
         "location": "Jihlava588 51",
         "thumbnail": null,
         "engine_match": null
-      },
-      {
-        "title": "Seat Altea XL 1.4 Tsi Style",
-        "url": "https://auto.bazos.cz/inzerat/225047569/seat-altea-xl-14-tsi-style.php",
-        "price_text": "135 000 Kč",
-        "price": 135000,
-        "location": "Semily512 51",
-        "thumbnail": null,
-        "engine_match": null
       }
     ]
   },
@@ -1172,23 +1190,23 @@
     "query": "fiat 500l 1.4 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=fiat%20500l%201.4%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:33.235234+00:00",
+    "scraped_at": "2026-12-11T22:51:25.641533+00:00",
     "listings": [
+      {
+        "title": "Fiat 500L 2015 1.4 Trekking 88 kW",
+        "url": "https://auto.bazos.cz/inzerat/227626041/fiat-500l-2015-14-trekking-88-kw.php",
+        "price_text": "169 999 Kč",
+        "price": 169999,
+        "location": "Chrudim537 01",
+        "thumbnail": null,
+        "engine_match": true
+      },
       {
         "title": "Fiat 500L 1.4 16V Cross",
         "url": "https://auto.bazos.cz/inzerat/227187751/fiat-500l-14-16v-cross.php",
         "price_text": "192 000 Kč",
         "price": 192000,
         "location": "Slovensko987 65",
-        "thumbnail": null,
-        "engine_match": true
-      },
-      {
-        "title": "Fiat 500L 2018 1.4 Turbo Lounge 88 kW",
-        "url": "https://auto.bazos.cz/inzerat/227457674/fiat-500l-2018-14-turbo-lounge-88-kw.php",
-        "price_text": "189 999 Kč",
-        "price": 189999,
-        "location": "Chrudim537 01",
         "thumbnail": null,
         "engine_match": true
       },
@@ -1220,10 +1238,10 @@
         "engine_match": true
       },
       {
-        "title": "Fiat 500L 2015 1.4 Trekking 88 kW",
-        "url": "https://auto.bazos.cz/inzerat/227455849/fiat-500l-2015-14-trekking-88-kw.php",
-        "price_text": "169 999 Kč",
-        "price": 169999,
+        "title": "Fiat 500L 2018 1.4 Turbo Lounge 88 kW",
+        "url": "https://auto.bazos.cz/inzerat/227457674/fiat-500l-2018-14-turbo-lounge-88-kw.php",
+        "price_text": "189 999 Kč",
+        "price": 189999,
         "location": "Chrudim537 01",
         "thumbnail": null,
         "engine_match": true
@@ -1235,7 +1253,7 @@
     "query": "opel zafira 7 míst benzín",
     "search_url": "https://auto.bazos.cz/?hledat=opel%20zafira%207%20m%C3%ADst%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:36.090125+00:00",
+    "scraped_at": "2026-12-11T22:51:28.361752+00:00",
     "listings": [
       {
         "title": "2015 Opel Zafira 7 míst, 125tkm benzin",
@@ -1262,7 +1280,7 @@
     "query": "renault grand scenic benzín",
     "search_url": "https://auto.bazos.cz/?hledat=renault%20grand%20scenic%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:38.750020+00:00",
+    "scraped_at": "2026-12-11T22:51:31.011604+00:00",
     "listings": []
   },
   {
@@ -1270,7 +1288,7 @@
     "query": "vw sharan benzín",
     "search_url": "https://auto.bazos.cz/?hledat=vw%20sharan%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:41.370096+00:00",
+    "scraped_at": "2026-12-11T22:51:33.624999+00:00",
     "listings": [
       {
         "title": "vw Sharan benzín 1.4 tsi",
@@ -1306,23 +1324,23 @@
     "query": "seat alhambra benzín",
     "search_url": "https://auto.bazos.cz/?hledat=seat%20alhambra%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:44.137930+00:00",
+    "scraped_at": "2026-12-11T22:51:36.377443+00:00",
     "listings": [
-      {
-        "title": "SEAT ALHAMBRA 1.4 tsi 7 míst, nová STK, dovoz NL",
-        "url": "https://auto.bazos.cz/inzerat/227583886/seat-alhambra-14-tsi-7-mist-nova-stk-dovoz-nl.php",
-        "price_text": "74 999 Kč",
-        "price": 74999,
-        "location": "Náchod551 01",
-        "thumbnail": null,
-        "engine_match": true
-      },
       {
         "title": "SEAT ALHAMBRA 1.4 TSI 110 kW / 150 PS – 7 MÍST – 200 000 KM",
         "url": "https://auto.bazos.cz/inzerat/227150574/seat-alhambra-14-tsi-110-kw-150-ps-7-mist-200-000-km.php",
         "price_text": "119 900 Kč",
         "price": 119900,
         "location": "Plzeň301 00",
+        "thumbnail": null,
+        "engine_match": true
+      },
+      {
+        "title": "SEAT ALHAMBRA 1.4 tsi 7 míst, nová STK, dovoz NL",
+        "url": "https://auto.bazos.cz/inzerat/227583886/seat-alhambra-14-tsi-7-mist-nova-stk-dovoz-nl.php",
+        "price_text": "74 999 Kč",
+        "price": 74999,
+        "location": "Náchod551 01",
         "thumbnail": null,
         "engine_match": true
       },
@@ -1369,23 +1387,41 @@
     "query": "dacia duster 1.6 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=dacia%20duster%201.6%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:46.929319+00:00",
+    "scraped_at": "2026-12-11T22:51:39.336158+00:00",
     "listings": [
+      {
+        "title": "Dacia Duster 1.6i 16V 84kw 4x4 SCe ČR",
+        "url": "https://auto.bazos.cz/inzerat/227620826/dacia-duster-16i-16v-84kw-4x4-sce-cr.php",
+        "price_text": "179 999 Kč",
+        "price": 179999,
+        "location": "Ostrava702 00",
+        "thumbnail": null,
+        "engine_match": true
+      },
+      {
+        "title": "Dacia Duster 1.6 77 KW BENZIN BEZ KOROZE",
+        "url": "https://auto.bazos.cz/inzerat/227613832/dacia-duster-16-77-kw-benzin-bez-koroze.php",
+        "price_text": "110 000 Kč",
+        "price": 110000,
+        "location": "Žďár nad Sázavou591 01",
+        "thumbnail": null,
+        "engine_match": true
+      },
+      {
+        "title": "DACIA DUSTER 1.6i 16V 77KW LPG,KLIMA,RÁM,HAGUSY",
+        "url": "https://auto.bazos.cz/inzerat/227607569/dacia-duster-16i-16v-77kw-lpgklimaramhagusy.php",
+        "price_text": "129 000 Kč",
+        "price": 129000,
+        "location": "Tachov348 15",
+        "thumbnail": null,
+        "engine_match": true
+      },
       {
         "title": "Dacia Duster 1.6 16v 77kW 4x4 Prestige",
         "url": "https://auto.bazos.cz/inzerat/227541623/dacia-duster-16-16v-77kw-4x4-prestige.php",
         "price_text": "179 900 Kč",
         "price": 179900,
         "location": "Opava747 70",
-        "thumbnail": null,
-        "engine_match": true
-      },
-      {
-        "title": "Dacia Duster 1.6 SCe 84kw 4x4 ČR DPH",
-        "url": "https://auto.bazos.cz/inzerat/227538591/dacia-duster-16-sce-84kw-4x4-cr-dph.php",
-        "price_text": "168 999 Kč",
-        "price": 168999,
-        "location": "Ostrava702 00",
         "thumbnail": null,
         "engine_match": true
       },
@@ -1413,24 +1449,6 @@
         "price_text": "114 990 Kč",
         "price": 114990,
         "location": "Nový Jičín742 74",
-        "thumbnail": null,
-        "engine_match": true
-      },
-      {
-        "title": "Dacia Duster 1.6 77 KW BENZIN BEZ KOROZE",
-        "url": "https://auto.bazos.cz/inzerat/227484047/dacia-duster-16-77-kw-benzin-bez-koroze.php",
-        "price_text": "110 000 Kč",
-        "price": 110000,
-        "location": "Žďár nad Sázavou591 01",
-        "thumbnail": null,
-        "engine_match": true
-      },
-      {
-        "title": "DACIA DUSTER 1.6i 16V 77KW LPG,KLIMA,RÁM,HAGUSY",
-        "url": "https://auto.bazos.cz/inzerat/227482930/dacia-duster-16i-16v-77kw-lpgklimaramhagusy.php",
-        "price_text": "129 000 Kč",
-        "price": 129000,
-        "location": "Tachov348 15",
         "thumbnail": null,
         "engine_match": true
       },
@@ -1513,7 +1531,7 @@
     "query": "nissan qashqai 1.6 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=nissan%20qashqai%201.6%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:49.715291+00:00",
+    "scraped_at": "2026-12-11T22:51:42.048989+00:00",
     "listings": [
       {
         "title": "Nissan Qashqai 1.6",
@@ -1630,7 +1648,7 @@
     "query": "hyundai ix35 1.6 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=hyundai%20ix35%201.6%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:52.355486+00:00",
+    "scraped_at": "2026-12-11T22:51:44.799718+00:00",
     "listings": [
       {
         "title": "Hyundai ix35 1.6 GDi Style,Navi,Keyless,Kamera,Tažné",
@@ -1687,7 +1705,7 @@
         "engine_match": true
       },
       {
-        "title": "AUTODÍLY OD ZDENDY Hyundai i10 i20 i30 i40 ix35 Tucson",
+        "title": "111 AUTODÍLY OD ZDENDY Hyundai i10 i20 i30 i40 ix35 Tucson",
         "url": "https://auto.bazos.cz/inzerat/227051881/autodily-od-zdendy-hyundai-skoda-kia-levne-originalni-dily.php",
         "price_text": "Dohodou",
         "price": null,
@@ -1702,7 +1720,7 @@
     "query": "mitsubishi asx 1.6 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=mitsubishi%20asx%201.6%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:54.915881+00:00",
+    "scraped_at": "2026-12-11T22:51:47.554163+00:00",
     "listings": [
       {
         "title": "Mitsubishi ASX 1.6i MIVEC 2WD Invite",
@@ -1810,7 +1828,7 @@
     "query": "suzuki sx4 1.6 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=suzuki%20sx4%201.6%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:57:57.696839+00:00",
+    "scraped_at": "2026-12-11T22:51:50.407443+00:00",
     "listings": [
       {
         "title": "Suzuki SX4 1.6 4×4 LPG | 88 kW |",
@@ -1818,6 +1836,33 @@
         "price_text": "90 000 Kč",
         "price": 90000,
         "location": "Olomouc779 00",
+        "thumbnail": null,
+        "engine_match": true
+      },
+      {
+        "title": "SUZUKI SX4 1.6 VVT 88kW /2010/KLIMA/TAŽNÉ/NOVÁ STK",
+        "url": "https://auto.bazos.cz/inzerat/227635504/suzuki-sx4-16-vvt-88kw-2010klimataznenova-stk.php",
+        "price_text": "85 000 Kč",
+        "price": 85000,
+        "location": "Cheb350 02",
+        "thumbnail": null,
+        "engine_match": true
+      },
+      {
+        "title": "Suzuki SX4 1.6 VVT",
+        "url": "https://auto.bazos.cz/inzerat/227634829/suzuki-sx4-16-vvt.php",
+        "price_text": "169 000 Kč",
+        "price": 169000,
+        "location": "Znojmo672 01",
+        "thumbnail": null,
+        "engine_match": true
+      },
+      {
+        "title": "SUZUKI SX4 1.6i 4x4 88 kw plná výbava",
+        "url": "https://auto.bazos.cz/inzerat/227599576/suzuki-sx4-16i-4x4-88-kw-plna-vybava.php",
+        "price_text": "134 000 Kč",
+        "price": 134000,
+        "location": "Jindřichův Hradec379 01",
         "thumbnail": null,
         "engine_match": true
       },
@@ -1919,33 +1964,6 @@
         "location": "Karviná736 01",
         "thumbnail": null,
         "engine_match": true
-      },
-      {
-        "title": "Suzuki SX4-4x4,rok2013,motor1.6benzín,88KW,najeto139805KM",
-        "url": "https://auto.bazos.cz/inzerat/226704599/suzuki-sx4-4x4rok2013motor16benzin88kwnajeto139805km.php",
-        "price_text": "159 000 Kč",
-        "price": 159000,
-        "location": "Písek399 01",
-        "thumbnail": null,
-        "engine_match": true
-      },
-      {
-        "title": "Suzuki SX4 1.6, 79kW (2007)",
-        "url": "https://auto.bazos.cz/inzerat/226316446/suzuki-sx4-16-79kw-2007.php",
-        "price_text": "135 000 Kč",
-        "price": 135000,
-        "location": "Brno venkov664 41",
-        "thumbnail": null,
-        "engine_match": true
-      },
-      {
-        "title": "Suzuki Sx4 2015",
-        "url": "https://auto.bazos.cz/inzerat/226457230/suzuki-sx4-2015.php",
-        "price_text": "199 999 Kč",
-        "price": 199999,
-        "location": "Uherské Hradiště687 71",
-        "thumbnail": null,
-        "engine_match": null
       }
     ]
   },
@@ -1954,7 +1972,7 @@
     "query": "suzuki vitara benzín",
     "search_url": "https://auto.bazos.cz/?hledat=suzuki%20vitara%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:00.467624+00:00",
+    "scraped_at": "2026-12-11T22:51:53.174310+00:00",
     "listings": [
       {
         "title": "Suzuki Grand Vitara 2.0, 4x4, benzin, 2007, 226.450 km",
@@ -2098,7 +2116,7 @@
     "query": "škoda yeti 1.2 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=%C5%A1koda%20yeti%201.2%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:03.379841+00:00",
+    "scraped_at": "2026-12-11T22:51:56.188995+00:00",
     "listings": [
       {
         "title": "Škoda Yeti, 1.2 TSI 77 kW servisní knížka",
@@ -2146,6 +2164,24 @@
         "engine_match": true
       },
       {
+        "title": "Škoda YETI 1.2 TSi 77 kW Active Plus",
+        "url": "https://auto.bazos.cz/inzerat/227625124/skoda-yeti-12-tsi-77-kw-active-plus.php",
+        "price_text": "135 000 Kč",
+        "price": 135000,
+        "location": "Klatovy339 01",
+        "thumbnail": null,
+        "engine_match": true
+      },
+      {
+        "title": "ŠKODA YETI Ambition 1.2 TSI 77KW 1 MAJITEL NEHAVAROVANÉ",
+        "url": "https://auto.bazos.cz/inzerat/227610053/skoda-yeti-ambition-12-tsi-77kw-1-majitel-nehavarovane.php",
+        "price_text": "137 000 Kč",
+        "price": 137000,
+        "location": "Havlíčkův Brod584 01",
+        "thumbnail": null,
+        "engine_match": true
+      },
+      {
         "title": "Škoda Yeti 1.2 TSI (77 kW) Experience",
         "url": "https://auto.bazos.cz/inzerat/227293751/skoda-yeti-12-tsi-77-kw-experience.php",
         "price_text": "109 000 Kč",
@@ -2178,15 +2214,6 @@
         "price_text": "159 000 Kč",
         "price": 159000,
         "location": "Cheb353 01",
-        "thumbnail": null,
-        "engine_match": true
-      },
-      {
-        "title": "ŠKODA YETI Ambition 1.2 TSI 77KW 1 MAJITEL NEHAVAROVANÉ - 1",
-        "url": "https://auto.bazos.cz/inzerat/227573087/skoda-yeti-ambition-12-tsi-77kw-1-majitel-nehavarovane-1.php",
-        "price_text": "139 000 Kč",
-        "price": 139000,
-        "location": "Havlíčkův Brod584 01",
         "thumbnail": null,
         "engine_match": true
       },
@@ -2225,15 +2252,6 @@
         "location": "Hradec Králové500 02",
         "thumbnail": null,
         "engine_match": true
-      },
-      {
-        "title": "Škoda Yeti 1.2 TSi (77 kW) – 134 540 km, Servisní kniha",
-        "url": "https://auto.bazos.cz/inzerat/226211540/skoda-yeti-12-tsi-77-kw-134-540-km-servisni-kniha.php",
-        "price_text": "129 900 Kč",
-        "price": 129900,
-        "location": "Klatovy339 01",
-        "thumbnail": null,
-        "engine_match": true
       }
     ]
   },
@@ -2242,7 +2260,7 @@
     "query": "subaru forester 2.0 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=subaru%20forester%202.0%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:06.041730+00:00",
+    "scraped_at": "2026-12-11T22:51:59.018019+00:00",
     "listings": [
       {
         "title": "Subaru Forester 2.0x 4x4 110kw Benz. / LPG AUTOMA",
@@ -2386,7 +2404,7 @@
     "query": "honda cr-v 1.8 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=honda%20cr-v%201.8%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:08.728290+00:00",
+    "scraped_at": "2026-12-11T22:52:01.847654+00:00",
     "listings": []
   },
   {
@@ -2394,8 +2412,17 @@
     "query": "hyundai tucson benzín",
     "search_url": "https://auto.bazos.cz/?hledat=hyundai%20tucson%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:11.491949+00:00",
+    "scraped_at": "2026-12-11T22:52:04.524708+00:00",
     "listings": [
+      {
+        "title": "Hyundai Tucson 2.0L LPG / 104kW / M5",
+        "url": "https://auto.bazos.cz/inzerat/227631545/hyundai-tucson-20l-lpg-104kw-m5.php",
+        "price_text": "111 900 Kč",
+        "price": 111900,
+        "location": "Slovensko987 65",
+        "thumbnail": null,
+        "engine_match": null
+      },
       {
         "title": "Hyundai Tucson 1.6 T-GDi ČR serviska TZ NAVI",
         "url": "https://auto.bazos.cz/inzerat/227538840/hyundai-tucson-16-t-gdi-cr-serviska-tz-navi.php",
@@ -2411,15 +2438,6 @@
         "price_text": "109 000 Kč",
         "price": 109000,
         "location": "Bruntál794 01",
-        "thumbnail": null,
-        "engine_match": null
-      },
-      {
-        "title": "Hyundai Tucson 1.6 GDi Comfort",
-        "url": "https://auto.bazos.cz/inzerat/227184891/hyundai-tucson-16-gdi-comfort.php",
-        "price_text": "150 000 Kč",
-        "price": 150000,
-        "location": "Slovensko987 65",
         "thumbnail": null,
         "engine_match": null
       },
@@ -2469,7 +2487,7 @@
         "engine_match": null
       },
       {
-        "title": "AUTODÍLY OD ZDENDY Hyundai i10 i20 i30 i40 ix35 Tucson",
+        "title": "111 AUTODÍLY OD ZDENDY Hyundai i10 i20 i30 i40 ix35 Tucson",
         "url": "https://auto.bazos.cz/inzerat/227051881/autodily-od-zdendy-hyundai-skoda-kia-levne-originalni-dily.php",
         "price_text": "Dohodou",
         "price": null,
@@ -2538,7 +2556,7 @@
     "query": "dacia dokker 1.6 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=dacia%20dokker%201.6%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:14.207500+00:00",
+    "scraped_at": "2026-12-11T22:52:07.348403+00:00",
     "listings": [
       {
         "title": "Dacia Dokker 1.6i 60kw benzín r.v 2014 Nova STK,162800km",
@@ -2546,6 +2564,15 @@
         "price_text": "75 000 Kč",
         "price": 75000,
         "location": "Brno621 00",
+        "thumbnail": null,
+        "engine_match": true
+      },
+      {
+        "title": "Dacia Dokker 1.6 SCe (Benzín+LPG), r. 2018, 1. maj, DPH",
+        "url": "https://auto.bazos.cz/inzerat/227629361/dacia-dokker-16-sce-benzinlpg-r-2018-1-maj-dph.php",
+        "price_text": "175 000 Kč",
+        "price": 175000,
+        "location": "Prostějov798 57",
         "thumbnail": null,
         "engine_match": true
       },
@@ -2665,15 +2692,6 @@
         "location": "Chrudim538 63",
         "thumbnail": null,
         "engine_match": true
-      },
-      {
-        "title": "Dacia Dokker 1.6 75kw benzín NA DÍLY",
-        "url": "https://auto.bazos.cz/inzerat/227192525/dacia-dokker-16-75kw-benzin-na-dily.php",
-        "price_text": "Dohodou",
-        "price": null,
-        "location": "Frýdek - Místek739 43",
-        "thumbnail": null,
-        "engine_match": true
       }
     ]
   },
@@ -2682,7 +2700,7 @@
     "query": "renault kangoo 1.6 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=renault%20kangoo%201.6%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:16.821909+00:00",
+    "scraped_at": "2026-12-11T22:52:10.102552+00:00",
     "listings": [
       {
         "title": "Renault Kangoo 1.6i,KLIMA,AUTOMAT,TAŽNÉ",
@@ -2690,6 +2708,15 @@
         "price_text": "80 000 Kč",
         "price": 80000,
         "location": "Kolín280 02",
+        "thumbnail": null,
+        "engine_match": true
+      },
+      {
+        "title": "Renault Kangoo, 1.6i 1.MAJ,VELMI PĚKNÉ,59810KM",
+        "url": "https://auto.bazos.cz/inzerat/227602878/renault-kangoo-16i-1majvelmi-pekne59810km.php",
+        "price_text": "165 000 Kč",
+        "price": 165000,
+        "location": "Plzeň301 00",
         "thumbnail": null,
         "engine_match": true
       },
@@ -2736,11 +2763,11 @@
     "query": "peugeot partner tepee benzín",
     "search_url": "https://auto.bazos.cz/?hledat=peugeot%20partner%20tepee%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:19.557231+00:00",
+    "scraped_at": "2026-12-11T22:52:12.822885+00:00",
     "listings": [
       {
         "title": "PEUGEOT PARTNER TEPEE 2009 1.6i 16v OUTDOOR",
-        "url": "https://auto.bazos.cz/inzerat/226822135/peugeot-partner-tepee-2009-16i-16v-outdoor.php",
+        "url": "https://auto.bazos.cz/inzerat/227600656/peugeot-partner-tepee-2009-16i-16v-outdoor.php",
         "price_text": "129 999 Kč",
         "price": 129999,
         "location": "Klatovy342 01",
@@ -2817,8 +2844,26 @@
     "query": "fiat doblo 1.4 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=fiat%20doblo%201.4%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:22.397211+00:00",
+    "scraped_at": "2026-12-11T22:52:15.590067+00:00",
     "listings": [
+      {
+        "title": "Fiat Doblo Cargo CNG",
+        "url": "https://auto.bazos.cz/inzerat/227633511/fiat-doblo-cargo-cng.php",
+        "price_text": "115 000 Kč",
+        "price": 115000,
+        "location": "Hodonín695 01",
+        "thumbnail": null,
+        "engine_match": null
+      },
+      {
+        "title": "Prodám Fiat Doblo II 1.4 T-Jet CNG 2012 Nová stk",
+        "url": "https://auto.bazos.cz/inzerat/227616414/prodam-fiat-doblo-ii-14-t-jet-cng-2012-nova-stk.php",
+        "price_text": "65 000 Kč",
+        "price": 65000,
+        "location": "Beroun266 01",
+        "thumbnail": null,
+        "engine_match": true
+      },
       {
         "title": "Fiat Doblo II 1.4 T-Jet CNG 2013 + kola letní a zimní",
         "url": "https://auto.bazos.cz/inzerat/225617525/fiat-doblo-ii-14-t-jet-cng-2013-kola-letni-a-zimni.php",
@@ -2883,15 +2928,6 @@
         "engine_match": true
       },
       {
-        "title": "Prodám Fiat Doblo II 1.4 T-Jet CNG 2012 Nová stk",
-        "url": "https://auto.bazos.cz/inzerat/227048868/prodam-fiat-doblo-ii-14-t-jet-cng-2012-nova-stkn.php",
-        "price_text": "69 990 Kč",
-        "price": 69990,
-        "location": "Beroun266 01",
-        "thumbnail": null,
-        "engine_match": true
-      },
-      {
         "title": "Fiat Dobló Cargo 1.4 benzin  2007  -2 místa",
         "url": "https://auto.bazos.cz/inzerat/226610582/fiat-doblo-cargo-14-benzin-2007-2-mista.php",
         "price_text": "69 900 Kč",
@@ -2917,15 +2953,6 @@
         "location": "Olomouc779 00",
         "thumbnail": null,
         "engine_match": true
-      },
-      {
-        "title": "Fiat Doblo Cargo CNG",
-        "url": "https://auto.bazos.cz/inzerat/226324784/fiat-doblo-cargo-cng.php",
-        "price_text": "115 000 Kč",
-        "price": 115000,
-        "location": "Hodonín695 01",
-        "thumbnail": null,
-        "engine_match": null
       },
       {
         "title": "Fiat Dobló Base L1 1.4t-jet 88kW CNG ČR DPH 1.majitel",
@@ -2961,7 +2988,7 @@
     "query": "citroen c4 picasso 1.6 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=citroen%20c4%20picasso%201.6%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:25.039228+00:00",
+    "scraped_at": "2026-12-11T22:52:18.407352+00:00",
     "listings": []
   },
   {
@@ -2969,7 +2996,7 @@
     "query": "ford c-max 1.8 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=ford%20c-max%201.8%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:27.812497+00:00",
+    "scraped_at": "2026-12-11T22:52:21.139737+00:00",
     "listings": [
       {
         "title": "Ford C-Max 1.8i 92kw",
@@ -3050,7 +3077,7 @@
     "query": "ford s-max benzín",
     "search_url": "https://auto.bazos.cz/?hledat=ford%20s-max%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:30.666844+00:00",
+    "scraped_at": "2026-12-11T22:52:24.155829+00:00",
     "listings": [
       {
         "title": "Ford S-MAX 1.6 EcoBoost 118 kW 2015",
@@ -3194,7 +3221,7 @@
     "query": "kia carens benzín",
     "search_url": "https://auto.bazos.cz/?hledat=kia%20carens%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:33.230504+00:00",
+    "scraped_at": "2026-12-11T22:52:26.847557+00:00",
     "listings": [
       {
         "title": "KIA Carens, 1.6, Benzín, rv. 2014/12 (c.j.2091)",
@@ -3230,7 +3257,7 @@
     "query": "toyota verso benzín",
     "search_url": "https://auto.bazos.cz/?hledat=toyota%20verso%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:35.914770+00:00",
+    "scraped_at": "2026-12-11T22:52:29.628198+00:00",
     "listings": [
       {
         "title": "Toyota Verso 1.6 / 2010 /  benzín",
@@ -3338,7 +3365,7 @@
     "query": "mitsubishi outlander 2.4 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=mitsubishi%20outlander%202.4%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:38.523343+00:00",
+    "scraped_at": "2026-12-11T22:52:32.196145+00:00",
     "listings": [
       {
         "title": "▶MITSUBISHI OUTLANDER II 2.4i 125KW,KŮŽE,NAVI,VÝHŘEV,SERVIS◀",
@@ -3365,7 +3392,7 @@
     "query": "suzuki grand vitara 2.0 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=suzuki%20grand%20vitara%202.0%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:41.315303+00:00",
+    "scraped_at": "2026-12-11T22:52:34.993923+00:00",
     "listings": []
   },
   {
@@ -3373,7 +3400,7 @@
     "query": "lada niva 1.7 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=lada%20niva%201.7%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:44.158039+00:00",
+    "scraped_at": "2026-12-11T22:52:37.803335+00:00",
     "listings": [
       {
         "title": "Lada NIVA, 1.7,2.MAJ,TAIGA,VÝBORNÝ STAV",
@@ -3427,7 +3454,7 @@
     "query": "toyota auris touring sports 1.6 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=toyota%20auris%20touring%20sports%201.6%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:46.888361+00:00",
+    "scraped_at": "2026-12-11T22:52:40.575344+00:00",
     "listings": [
       {
         "title": "Toyota Auris Touring Sports 1.6 Valvematic, 2013",
@@ -3454,7 +3481,7 @@
     "query": "opel astra combi 1.4 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=opel%20astra%20combi%201.4%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:49.620938+00:00",
+    "scraped_at": "2026-12-11T22:52:43.406075+00:00",
     "listings": [
       {
         "title": "Opel Astra Sport Tourer 1.4 Turbo / 103kW / M6",
@@ -3490,7 +3517,7 @@
     "query": "opel insignia combi benzín",
     "search_url": "https://auto.bazos.cz/?hledat=opel%20insignia%20combi%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:52.501063+00:00",
+    "scraped_at": "2026-12-11T22:52:46.230716+00:00",
     "listings": []
   },
   {
@@ -3498,7 +3525,7 @@
     "query": "škoda superb combi benzín",
     "search_url": "https://auto.bazos.cz/?hledat=%C5%A1koda%20superb%20combi%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:55.284840+00:00",
+    "scraped_at": "2026-12-11T22:52:49.065882+00:00",
     "listings": [
       {
         "title": "ŠKODA SUPERB II 2.0 TSI 147 kW DSG COMBI | AMBITION",
@@ -3579,7 +3606,7 @@
     "query": "hyundai i40 combi benzín",
     "search_url": "https://auto.bazos.cz/?hledat=hyundai%20i40%20combi%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:58:57.922791+00:00",
+    "scraped_at": "2026-12-11T22:52:51.791037+00:00",
     "listings": []
   },
   {
@@ -3587,7 +3614,7 @@
     "query": "daewoo lacetti kombi benzín",
     "search_url": "https://auto.bazos.cz/?hledat=daewoo%20lacetti%20kombi%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:59:00.556618+00:00",
+    "scraped_at": "2026-12-11T22:52:54.459132+00:00",
     "listings": []
   },
   {
@@ -3595,7 +3622,7 @@
     "query": "škoda octavia 3 combi 1.4 tsi benzín",
     "search_url": "https://auto.bazos.cz/?hledat=%C5%A1koda%20octavia%203%20combi%201.4%20tsi%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=350000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:59:03.292836+00:00",
+    "scraped_at": "2026-12-11T22:52:57.329842+00:00",
     "listings": [
       {
         "title": "Škoda Octavia 3 Combi 1.4 TSI 103 kW",
@@ -3603,6 +3630,15 @@
         "price_text": "239 000 Kč",
         "price": 239000,
         "location": "Ostrava719 00",
+        "thumbnail": null,
+        "engine_match": true
+      },
+      {
+        "title": "►Skoda Octavia III COMBI • 1.4TSI • 103KW • 2014 • 175tKM◄",
+        "url": "https://auto.bazos.cz/inzerat/226947196/skoda-octavia-iii-combi-14tsi-103kw-2014-175tkm.php",
+        "price_text": "229 000 Kč",
+        "price": 229000,
+        "location": "Zlín763 16",
         "thumbnail": null,
         "engine_match": true
       },
@@ -3625,6 +3661,15 @@
         "engine_match": true
       },
       {
+        "title": "Škoda Octavia 3 Combi 1.4 TSI 103 kW DSG, 2013, odpočet DPH",
+        "url": "https://auto.bazos.cz/inzerat/227621165/skoda-octavia-3-combi-14-tsi-103-kw-dsg-2013-odpocet-dph.php",
+        "price_text": "185 900 Kč",
+        "price": 185900,
+        "location": "Vyškov683 35",
+        "thumbnail": null,
+        "engine_match": true
+      },
+      {
         "title": "Škoda Octavia III Combi, 1.4 TSI 81kW - CNG + Benzín, DPH",
         "url": "https://auto.bazos.cz/inzerat/227250260/skoda-octavia-iii-combi-14-tsi-81kw-cng-benzin-puvod.php",
         "price_text": "102 990 Kč",
@@ -3643,29 +3688,11 @@
         "engine_match": true
       },
       {
-        "title": "Prodám Škoda Octavia 3 CNG",
-        "url": "https://auto.bazos.cz/inzerat/227384906/prodam-skoda-octavia-3-cng.php",
-        "price_text": "130 000 Kč",
-        "price": 130000,
-        "location": "Pardubice530 03",
-        "thumbnail": null,
-        "engine_match": null
-      },
-      {
         "title": "Škoda Octavia 3 1.4 tsi 110kw DSG Combi",
         "url": "https://auto.bazos.cz/inzerat/227058493/skoda-octavia-14-tsi-110kw-dsg-combi.php",
         "price_text": "279 900 Kč",
         "price": 279900,
         "location": "Chrudim539 73",
-        "thumbnail": null,
-        "engine_match": true
-      },
-      {
-        "title": "►Skoda Octavia III COMBI • 1.4TSI • 103KW • 2014 • 175tKM◄",
-        "url": "https://auto.bazos.cz/inzerat/226947196/skoda-octavia-iii-combi-14tsi-103kw-2014-175tkm.php",
-        "price_text": "229 000 Kč",
-        "price": 229000,
-        "location": "Zlín763 16",
         "thumbnail": null,
         "engine_match": true
       },
@@ -3739,7 +3766,7 @@
     "query": "škoda octavia 3 combi 1.6 mpi benzín",
     "search_url": "https://auto.bazos.cz/?hledat=%C5%A1koda%20octavia%203%20combi%201.6%20mpi%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=350000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:59:06.095984+00:00",
+    "scraped_at": "2026-12-11T22:53:00.116145+00:00",
     "listings": []
   },
   {
@@ -3747,7 +3774,7 @@
     "query": "dacia duster 2 1.6 sce benzín",
     "search_url": "https://auto.bazos.cz/?hledat=dacia%20duster%202%201.6%20sce%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=350000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:59:08.796021+00:00",
+    "scraped_at": "2026-12-11T22:53:02.811876+00:00",
     "listings": [
       {
         "title": "DACIA DUSTER II 1.6 SCe 84 kW PRESTIGE–2019, ČR, 137 000 KM",
@@ -3765,7 +3792,7 @@
     "query": "škoda octavia 3 1.0 tsi benzín",
     "search_url": "https://auto.bazos.cz/?hledat=%C5%A1koda%20octavia%203%201.0%20tsi%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=350000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:59:11.513673+00:00",
+    "scraped_at": "2026-12-11T22:53:05.600365+00:00",
     "listings": [
       {
         "title": "ŠKODA OCTAVIA 3 KOMBI  1.0 TSI 85KW  TAŽNÉ-VYHŘ.SEDADLA",
@@ -3795,6 +3822,15 @@
         "engine_match": true
       },
       {
+        "title": "Škoda Octavia 3 sedan 1.0 TSI 85kw",
+        "url": "https://auto.bazos.cz/inzerat/227626252/skoda-octavia-3-sedan-10-tsi-85kw.php",
+        "price_text": "Dohodou",
+        "price": null,
+        "location": "Ostrava742 83",
+        "thumbnail": null,
+        "engine_match": true
+      },
+      {
         "title": "ŠKODA OCTAVIA 3 KOMBI  1.0 TSI 85KW TAŽNÉ-KŮŽE-TOP",
         "url": "https://auto.bazos.cz/inzerat/226081456/skoda-octavia-3-kombi-10-tsi-85kw-ambition.php",
         "price_text": "210 000 Kč",
@@ -3810,7 +3846,7 @@
     "query": "vw touran benzín",
     "search_url": "https://auto.bazos.cz/?hledat=vw%20touran%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:59:14.243740+00:00",
+    "scraped_at": "2026-12-11T22:53:08.287773+00:00",
     "listings": [
       {
         "title": "VOLKSWAGEN TOURAN 1.6 Mpi 75 KW UNITED r.7/2008 177tkm LPG",
@@ -3855,14 +3891,23 @@
     "query": "vw tiguan benzín",
     "search_url": "https://auto.bazos.cz/?hledat=vw%20tiguan%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=350000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:59:16.934863+00:00",
+    "scraped_at": "2026-12-11T22:53:11.123903+00:00",
     "listings": [
       {
-        "title": "Volkswagen Tiguan 1.4TSI MANUÁL 92KW VÝHŘEV SENZORY SERVISKA",
-        "url": "https://auto.bazos.cz/inzerat/226936658/audi-q3-14tfsi-manual-110-kw-led-serviska-tazne-zarizeni.php",
-        "price_text": "255 000 Kč",
-        "price": 255000,
+        "title": "Volkswagen Tiguan 1.4TSI MANUÁL 92 kW SERVISKA VÝHŘEV ŘEMEN",
+        "url": "https://auto.bazos.cz/inzerat/227465601/volkswagen-tiguan-14tsi-manual-92-kw-serviska-vyhrev-remen.php",
+        "price_text": "249 900 Kč",
+        "price": 249900,
         "location": "Brno625 00",
+        "thumbnail": null,
+        "engine_match": true
+      },
+      {
+        "title": "Vw volkswagen tiguan 1.4tsi comfort tažné klima",
+        "url": "https://auto.bazos.cz/inzerat/227605476/vw-volkswagen-tiguan-14tsi-comfort-tazne-klima.php",
+        "price_text": "159 000 Kč",
+        "price": 159000,
+        "location": "Nymburk289 07",
         "thumbnail": null,
         "engine_match": true
       },
@@ -3930,19 +3975,19 @@
         "engine_match": true
       },
       {
-        "title": "Volkswagen Tiguan 1.4TSI MANUÁL 92 kW SERVISKA VÝHŘEV",
-        "url": "https://auto.bazos.cz/inzerat/226705349/volkswagen-tiguan-14tsi-manual-92-kw-serviska-vyhrev.php",
-        "price_text": "255 000 Kč",
-        "price": 255000,
+        "title": "Volkswagen Tiguan 1.4TSI MANUÁL 92KW VÝHŘEV SENZORY SERVISKA",
+        "url": "https://auto.bazos.cz/inzerat/226936658/audi-q3-14tfsi-manual-110-kw-led-serviska-tazne-zarizeni.php",
+        "price_text": "249 900 Kč",
+        "price": 249900,
         "location": "Brno625 00",
         "thumbnail": null,
         "engine_match": true
       },
       {
-        "title": "Volkswagen Tiguan 1.4TSI MANUÁL 92 kW SERVISKA VÝHŘEV ŘEMEN",
-        "url": "https://auto.bazos.cz/inzerat/227465601/volkswagen-tiguan-14tsi-manual-92-kw-serviska-vyhrev-remen.php",
-        "price_text": "255 000 Kč",
-        "price": 255000,
+        "title": "Volkswagen Tiguan 1.4TSI MANUÁL 92 kW SERVISKA VÝHŘEV",
+        "url": "https://auto.bazos.cz/inzerat/226705349/volkswagen-tiguan-14tsi-manual-92-kw-serviska-vyhrev.php",
+        "price_text": "249 900 Kč",
+        "price": 249900,
         "location": "Brno625 00",
         "thumbnail": null,
         "engine_match": true
@@ -3954,7 +3999,7 @@
     "query": "škoda octavia tour combi benzín",
     "search_url": "https://auto.bazos.cz/?hledat=%C5%A1koda%20octavia%20tour%20combi%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:59:19.711905+00:00",
+    "scraped_at": "2026-12-11T22:53:13.854383+00:00",
     "listings": [
       {
         "title": "ŠKODA OCTAVIA TOUR COMBI, 1.6  Benzín 75kW",
@@ -3972,7 +4017,7 @@
     "query": "citroen xsara picasso benzín",
     "search_url": "https://auto.bazos.cz/?hledat=citroen%20xsara%20picasso%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:59:22.492820+00:00",
+    "scraped_at": "2026-12-11T22:53:16.498408+00:00",
     "listings": []
   },
   {
@@ -3980,7 +4025,7 @@
     "query": "toyota rav4 2.0 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=toyota%20rav4%202.0%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:59:25.157203+00:00",
+    "scraped_at": "2026-12-11T22:53:19.191142+00:00",
     "listings": [
       {
         "title": "Toyota RAV4 2.0 4x4, 1995, ideální pro myslivce",
@@ -4003,8 +4048,8 @@
       {
         "title": "Toyota Rav4, 2.0VVTi, 4x4, tažné",
         "url": "https://auto.bazos.cz/inzerat/227117173/toyota-rav4-20vvti-4x4-tazne.php",
-        "price_text": "105 000 Kč",
-        "price": 105000,
+        "price_text": "125 000 Kč",
+        "price": 125000,
         "location": "Hradec Králové500 11",
         "thumbnail": null,
         "engine_match": true
@@ -4124,7 +4169,7 @@
     "query": "nissan x-trail benzín",
     "search_url": "https://auto.bazos.cz/?hledat=nissan%20x-trail%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:59:27.948704+00:00",
+    "scraped_at": "2026-12-11T22:53:21.881107+00:00",
     "listings": [
       {
         "title": "Nissan X-trail T31",
@@ -4142,7 +4187,7 @@
     "query": "kia sportage 2.0 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=kia%20sportage%202.0%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:59:30.513920+00:00",
+    "scraped_at": "2026-12-11T22:53:24.455778+00:00",
     "listings": [
       {
         "title": "Prodám Kia Sportage 2.0 i",
@@ -4241,13 +4286,13 @@
     "query": "opel meriva benzín",
     "search_url": "https://auto.bazos.cz/?hledat=opel%20meriva%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:59:33.358545+00:00",
+    "scraped_at": "2026-12-11T22:53:27.463923+00:00",
     "listings": [
       {
-        "title": "Opel Meriva 1,6 74 kW KLIMA AUTOMAT benzín",
-        "url": "https://auto.bazos.cz/inzerat/227530193/opel-meriva-16-74-kw-klima-automat-benzin.php",
-        "price_text": "59 900 Kč",
-        "price": 59900,
+        "title": "Opel Meriva 1,6 16V 74 kW AUTOMAT Essentia benzín",
+        "url": "https://auto.bazos.cz/inzerat/227609958/opel-meriva-16-16v-74-kw-automat-essentia-benzin.php",
+        "price_text": "54 900 Kč",
+        "price": 54900,
         "location": "Jičín507 05",
         "thumbnail": null,
         "engine_match": true
@@ -4289,10 +4334,10 @@
         "engine_match": null
       },
       {
-        "title": "Opel Meriva 1,6 16V 74 kW AUTOMAT Essentia benzín",
-        "url": "https://auto.bazos.cz/inzerat/226964504/opel-meriva-16-16v-74-kw-automat-essentia-benzin.php",
-        "price_text": "54 900 Kč",
-        "price": 54900,
+        "title": "Opel Meriva 1,6 74 kW KLIMA AUTOMAT benzín",
+        "url": "https://auto.bazos.cz/inzerat/227530193/opel-meriva-16-74-kw-klima-automat-benzin.php",
+        "price_text": "59 900 Kč",
+        "price": 59900,
         "location": "Jičín507 05",
         "thumbnail": null,
         "engine_match": true
@@ -4313,7 +4358,7 @@
     "query": "peugeot 3008 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=peugeot%203008%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:59:35.992274+00:00",
+    "scraped_at": "2026-12-11T22:53:30.122362+00:00",
     "listings": [
       {
         "title": "Peugeot 3008, 1.6i 88 kW panorama",
@@ -4379,15 +4424,6 @@
         "engine_match": true
       },
       {
-        "title": "Peugeot 3008 1.6 benzín | 2011 | 228 775 km | STK 05/2027",
-        "url": "https://auto.bazos.cz/inzerat/226149698/peugeot-3008-16-benzin-2011-228-775-km-stk-052027.php",
-        "price_text": "55 000 Kč",
-        "price": 55000,
-        "location": "Mělník277 11",
-        "thumbnail": null,
-        "engine_match": true
-      },
-      {
         "title": "Peugeot 3008 1.6THP 115kW PREMIUM ČR (2010)",
         "url": "https://auto.bazos.cz/inzerat/226147704/peugeot-3008-16thp-115kw-premium-cr-2010.php",
         "price_text": "59 999 Kč",
@@ -4431,15 +4467,6 @@
         "location": "Teplice415 01",
         "thumbnail": null,
         "engine_match": null
-      },
-      {
-        "title": "Peugeot 3008 1.6i 16V",
-        "url": "https://auto.bazos.cz/inzerat/224931558/peugeot-3008-16i-16v.php",
-        "price_text": "99 999 Kč",
-        "price": 99999,
-        "location": "Rychnov nad Kněžnou517 41",
-        "thumbnail": null,
-        "engine_match": true
       }
     ]
   },
@@ -4448,7 +4475,7 @@
     "query": "peugeot 5008 benzín",
     "search_url": "https://auto.bazos.cz/?hledat=peugeot%205008%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:59:38.627108+00:00",
+    "scraped_at": "2026-12-11T22:53:32.766247+00:00",
     "listings": [
       {
         "title": "Peugeot 5008 1.6 THP, 115kW (2011)",
@@ -4547,7 +4574,7 @@
     "query": "bmw 3 touring benzín",
     "search_url": "https://auto.bazos.cz/?hledat=bmw%203%20touring%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=350000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:59:41.209007+00:00",
+    "scraped_at": "2026-12-11T22:53:35.364347+00:00",
     "listings": []
   },
   {
@@ -4555,7 +4582,7 @@
     "query": "mercedes c-klasse combi t-modell benzín",
     "search_url": "https://auto.bazos.cz/?hledat=mercedes%20c-klasse%20combi%20t-modell%20benz%C3%ADn&hlokalita=&humkreis=25&cenaod=50000&cenado=350000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:59:43.913403+00:00",
+    "scraped_at": "2026-12-11T22:53:37.999308+00:00",
     "listings": []
   },
   {
@@ -4563,7 +4590,7 @@
     "query": "škoda octavia combi g-tec cng",
     "search_url": "https://auto.bazos.cz/?hledat=%C5%A1koda%20octavia%20combi%20g-tec%20cng&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:59:46.641644+00:00",
+    "scraped_at": "2026-12-11T22:53:40.700667+00:00",
     "listings": [
       {
         "title": "Škoda Octavia III Combi, 1.4 TSI 81kW - CNG + Benzín, DPH",
@@ -4573,15 +4600,6 @@
         "location": "Mladá Boleslav293 01",
         "thumbnail": null,
         "engine_match": true
-      },
-      {
-        "title": "Prodám Škoda Octavia 3 CNG",
-        "url": "https://auto.bazos.cz/inzerat/227384906/prodam-skoda-octavia-3-cng.php",
-        "price_text": "130 000 Kč",
-        "price": 130000,
-        "location": "Pardubice530 03",
-        "thumbnail": null,
-        "engine_match": null
       },
       {
         "title": "Škoda OCTAVIA 3 COMBI, 1,4 TSI G-TEC 81 kW",
@@ -4608,7 +4626,7 @@
     "query": "seat leon st tgi cng",
     "search_url": "https://auto.bazos.cz/?hledat=seat%20leon%20st%20tgi%20cng&hlokalita=&humkreis=25&cenaod=50000&cenado=350000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:59:49.448122+00:00",
+    "scraped_at": "2026-12-11T22:53:43.473592+00:00",
     "listings": [
       {
         "title": "SEAT LEON 1.4 TGI CNG + BENZÍN | 81 kW | 6ST. MANUÁL | ČR",
@@ -4689,7 +4707,7 @@
     "query": "seat arona tgi cng",
     "search_url": "https://auto.bazos.cz/?hledat=seat%20arona%20tgi%20cng&hlokalita=&humkreis=25&cenaod=50000&cenado=350000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:59:52.232837+00:00",
+    "scraped_at": "2026-12-11T22:53:46.398179+00:00",
     "listings": [
       {
         "title": "Seat Arona 1.0 TGI,2.MAJITEL,CNG",
@@ -4770,7 +4788,7 @@
     "query": "škoda kamiq g-tec cng",
     "search_url": "https://auto.bazos.cz/?hledat=%C5%A1koda%20kamiq%20g-tec%20cng&hlokalita=&humkreis=25&cenaod=50000&cenado=200000&Submit=Hled%C3%A1n%C3%AD",
     "status": "ok",
-    "scraped_at": "2026-12-10T21:59:54.928739+00:00",
+    "scraped_at": "2026-12-11T22:53:49.097704+00:00",
     "listings": []
   }
 ]
